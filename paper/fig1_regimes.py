@@ -31,4 +31,4 @@ ax.set_title('(b) staircase edges ($\\mu\\neq0$): exponential\n trapping in a bo
 cax=fig.add_axes([0.3,0.06,0.4,0.025]); sm=plt.cm.ScalarMappable(norm=nz,cmap=cmz)
 cb=fig.colorbar(sm,cax=cax,orientation='horizontal'); cb.set_ticks([-6,-4,-2,0,2]); cb.set_label(r'$\log_{10}(\rho/\rho_{\rm unif})$',fontsize=7)
 fig.subplots_adjust(left=0.02,right=0.98,top=0.86,bottom=0.12,wspace=0.08)
-fig.savefig('../paper/figs/fig1_regimes.pdf'); fig.savefig('/tmp/fig1_regimes.png',dpi=130)
+fig.savefig('../paper/figs/fig1_regimes.pdf')
