@@ -155,7 +155,7 @@ ax.text(0,0,'liquid',ha='center',va='center'); ax.text(-0.8,-0.02,'frozen',fonts
 ax.set_aspect('equal'); ax.axis('off'); ax.set_title('(a) tangent continuation')
 me=np.array(mu['mu_exact']); mf=np.array(mu['mu_fem'])
 axs[1].plot(me[:,0],me[:,1],'-',color='k',lw=0.9,label=r'$\ln\frac{1-\kappa}{\kappa}$ (exact lattice)'); axs[1].plot(mf[:,0],mf[:,1],'o',ms=2.5,color=C1,label='limit shape + tangent')
-axs[1].set_xlabel(r'$\kappa$'); axs[1].set_ylabel(r'$\mu(\kappa)\,\delta/2$'); axs[1].legend(frameon=False,fontsize=6); axs[1].set_title('(b) boundary chemical potential')
+axs[1].set_xlabel(r'$\kappa$'); axs[1].set_ylabel(r'$\sqrt{2}\,\Delta\,\mu(\kappa)$'); axs[1].legend(frameon=False,fontsize=6); axs[1].set_title('(b) boundary chemical potential')
 ce=np.array(mu['cum_exact']); cf=np.array(mu['cum_fem']); cn=np.array(mu['cum_naive'])
 axs[2].plot(ce[:,0],ce[:,1],'-',color='k',lw=0.9,label=r'$\ln2-H(\kappa)$'); axs[2].plot(cf[:,0],cf[:,1],'o',ms=2.5,color=C1,label='tangent continuation')
 axs[2].plot(cn[:,0],cn[:,1],'s',ms=2.5,color=C2,label='naive penalty FEM')

@@ -39,7 +39,7 @@ Here we ask a different and very elementary question. Suppose a finite region is
 
 Our main results are the following.
 
-(i) \emph{Boundary chemical potential} (Sec.~\ref{sec:mu}). We introduce $\mu(s)=\delta\ln Z/\delta h_\partial(s)$, the response of the macroscopic entropy to a shift of the boundary height. This is precisely the perturbation created by a defect and the string that connects it to the boundary, so to leading exponential order the defect weight is $\exp\int\mu\,\dd s$, Eq.~\eqref{eq:mu}. On a straight edge next to an untilted liquid, $\mu=0$ and only the power laws of the Coulomb gas remain; next to tilted or frozen regions, $\mu\neq0$ and defects are trapped. In frozen regions the limit shape~\cite{CohnKenyonPropp2001,KenyonOkounkov2007} does not determine $\mu$. We propose to fix it by continuing the dual variables of the complex Burgers equation along tangent lines to the arctic curve, a reversed use of the tangent method~\cite{ColomoSportiello2016,DiFrancescoGuitter2018}. For the Aztec diamond this ansatz gives $\mu\Delta/2=\ln[(1-\kappa)/\kappa]$, Eq.~\eqref{eq:muaztec}, identical to the slope of the exact lattice law, whereas a naive regularization is off by a factor of about $1.45$. In a ``house''-shaped domain that mixes straight and staircase edges, the same construction predicts the exponential trapping rate and the optimal trapping point without free parameters (Fig.~\ref{fig:house}).
+(i) \emph{Boundary chemical potential} (Sec.~\ref{sec:mu}). We introduce $\mu(s)=\delta\ln Z/\delta h_\partial(s)$, the response of the macroscopic entropy to a shift of the boundary height. This is precisely the perturbation created by a defect and the string that connects it to the boundary, so to leading exponential order the defect weight is $\exp\int\mu\,\dd s$, Eq.~\eqref{eq:mu}. On a straight edge next to an untilted liquid, $\mu=0$ and only the power laws of the Coulomb gas remain; next to tilted or frozen regions, $\mu\neq0$ and defects are trapped. In frozen regions the limit shape~\cite{CohnKenyonPropp2001,KenyonOkounkov2007} does not determine $\mu$. We propose to fix it by continuing the dual variables of the complex Burgers equation along tangent lines to the arctic curve, a reversed use of the tangent method~\cite{ColomoSportiello2016,DiFrancescoGuitter2018}. For the Aztec diamond this ansatz gives a change of $\ln w$ per lattice step $\sqrt2\,\Delta\,\mu=\ln[(1-\kappa)/\kappa]$, Eq.~\eqref{eq:muaztec}, identical to the slope of the exact lattice law, whereas a naive regularization is off by a factor of about $1.45$. In a ``house''-shaped domain that mixes straight and staircase edges, the same construction predicts the exponential trapping rate and the optimal trapping point without free parameters (Fig.~\ref{fig:house}).
 
 (ii) \emph{Layer cost and competing channels} (Sec.~\ref{sec:mu}). When the defect path runs along frozen edges, linear response is not enough. Each defect on a frozen staircase forces a zipper of dominoes, and two zippers meeting at a corner remove a layer of the domain. The resulting rule, Eq.~\eqref{eq:rule}, adds the layer-removal cost $\partial\ln Z/\partial(\text{size})$ and optimizes over nested channels. Inferred from the Aztec diamond, it predicts the exact pair rates for lozenge tilings of hexagons to within $0.4\%$ (Table~\ref{tab:lozenge}). The layer cost required by consistency is exactly the derivative of $\ln Z$ along the defect-free side of the hexagon, Eq.~\eqref{eq:layerhex}. Near the corner the rule reduces to the entropy of a single free lattice path, Eq.~\eqref{eq:freepath}, which no hexagon parameter enters; further out it reduces to linear response, and the exact data confirm where it switches between the two.
 
@@ -168,7 +168,7 @@ Equation~\eqref{eq:thmE} is equivalent to the boundary generating function of Ch
 %=====================================================================
 
 \subsection{Definition}
-A defect and the removed cell are joined, along the boundary, by an arc $\Gamma$ on which the boundary height is shifted by $\Delta=2$ in units of $h$ (the Thurston height winds by $4$ around a monomer). To leading exponential order the defect weight is the change of the macroscopic entropy. Since the shift is of order $1/n$ in scaled units, this is the linear response
+A defect and the removed cell are joined, along the boundary, by an arc $\Gamma$ on which the boundary height is shifted by $\Delta=\pm2$ in units of $h$ (the Thurston height winds by $4$ around a monomer). With the convention of Sec.~\ref{sec:model}, $\Delta=-2$ on the counterclockwise arc from a removed black cell to a white defect; equivalently $\Delta=+2$ on the complementary arc, since a global shift of $h$ leaves $Z$ unchanged. To leading exponential order the defect weight is the change of the macroscopic entropy. Since the shift is of order $1/n$ in scaled units, this is the linear response
 \begin{equation}
 \begin{split}\ln w&\simeq \Delta\int_\Gamma\mu(s)\,\dd s,\\ \mu(s)&=\frac{\delta \ln Z}{\delta h_\partial(s)}=\mathbf n\cdot\nabla_{\!p}\,\mathrm{ent}(\nabla h)\big|_{\partial},\end{split}
 \label{eq:mu}
@@ -182,27 +182,27 @@ For the uniform Aztec diamond ($|x|+|y|\le1$) the local dimer probabilities are 
 \begin{equation}
 p_{E,W}=\frac12+\frac1\pi\arctan\frac{\pm2x-1}{\sqrt{1-2x^2-2y^2}},
 \end{equation}
-and similarly $p_{N,S}$ with $y$. Their ratios have finite limits on the arctic circle. The tangent from the edge point $P(\kappa)=(-1+\kappa,-\kappa)$ touches the circle at
+and $p_{N,S}$ is obtained by replacing $\pm2x$ with $\mp2y$. Their ratios have finite limits on the arctic circle. The tangent from the edge point $P(\kappa)=(-1+\kappa,-\kappa)$ touches the circle at
 \begin{equation}
 Q(\kappa)=\frac{\bigl(2\kappa^2-1,\;2\kappa^2-4\kappa+1\bigr)}{2(2\kappa^2-2\kappa+1)} .
 \end{equation}
-On the arctic circle the dual variables are
+The CKP entropy per domino depends on $\nabla h$ through these four probabilities, and its gradient $F$ is $-\tfrac12\ln$ of the ratios $\sin\pi p_E/\sin\pi p_W$ and $\sin\pi p_N/\sin\pi p_S$. Since a domino covers two cells, $\nabla_p\mathrm{ent}=F/2$. On the arctic circle
 $F(x,y)=\bigl(-\tfrac12\ln|\tfrac{1+2x}{1-2x}|,\ \tfrac12\ln|\tfrac{1+2y}{1-2y}|\bigr)$.
 At $Q=(X,Y)$, which satisfies $X^2+Y^2=\tfrac12$, one finds
 \begin{equation}
 \frac{1+2X}{1-2X}=\frac{\kappa(2\kappa-1)}{1-\kappa},\qquad
 \frac{1+2Y}{1-2Y}=\frac{(2\kappa-1)(\kappa-1)}{\kappa},
 \end{equation}
-so that the factor $2\kappa-1$ cancels and $F_x+F_y=\tfrac12\ln[(1-\kappa)^2/\kappa^2]$ for all $\kappa$. Projecting the dual variables at $Q$ onto the edge normal therefore gives
+so that the factor $2\kappa-1$ cancels and $F_x+F_y=\tfrac12\ln[(1-\kappa)^2/\kappa^2]$ for all $\kappa$. With the outward normal $\mathbf n=-(1,1)/\sqrt2$ of the south-west edge, the tangent continuation gives $\mu(\kappa)=-(F_x+F_y)/(2\sqrt2)$ at $P(\kappa)$. The arc $\Gamma$ from the removed tip runs counterclockwise, so $\Delta=-2$, and a lattice step along the staircase edge has length $\sqrt2$. Equation~\eqref{eq:mu} then predicts the change of $\ln w$ per step,
 \begin{equation}
-\frac{\Delta}{2}\,\mu(\kappa)=\frac12\ln\!\left[\Bigl(\frac{1-\kappa}{\kappa}\Bigr)^{\!2}\right]=\ln\frac{1-\kappa}{\kappa}
+\frac{\dd\ln w}{\dd k}=\sqrt2\,\Delta\,\mu(\kappa)=F_x+F_y=\ln\frac{1-\kappa}{\kappa},
 \label{eq:muaztec}
 \end{equation}
 identically in $\kappa$. This is exactly the lattice slope $\ln[(n-k)/k]$ that follows from Eq.~\eqref{eq:thmD}, and from Eq.~\eqref{eq:thmC} for $k>n/2$. The limit shape plus tangent continuation thus reproduces the slope of the large-deviation profile $n[H(\kappa)-\ln2]$ of the Aztec diamond (Fig.~\ref{fig:azmu}); its constant offset $\ln2$ is the layer cost of Sec.~\ref{sec:layer}. The same procedure applied to the arctic curve extracted from a finite-element solution reproduces Eq.~\eqref{eq:muaztec} to 1--3\%.
 
 \begin{figure*}[t]
 \includegraphics[width=\textwidth]{figs/fig7_aztec_mu.pdf}
-\caption{Boundary chemical potential of the Aztec diamond. (a) The dual variables are constant along tangent lines to the arctic circle, so $\mu$ at the edge point $P(\kappa)$ is set by the tangency point $Q(\kappa)$. (b) $\mu(\kappa)$ from the limit shape with tangent continuation (symbols, extracted from a finite-element limit shape) against the exact lattice value $\ln[(1-\kappa)/\kappa]$ (line). (c) Integrated rate: exact continuum result (line), tangent continuation (circles) and the naive penalty-regularized linear response (squares), which is biased by a factor of about $1.45$.}
+\caption{Boundary chemical potential of the Aztec diamond. (a) The dual variables are constant along tangent lines to the arctic circle, so $\mu$ at the edge point $P(\kappa)$ is set by the tangency point $Q(\kappa)$. (b) Change of $\ln w$ per lattice step, $\sqrt2\,\Delta\,\mu(\kappa)$, from the limit shape with tangent continuation (symbols, extracted from a finite-element limit shape) against the exact lattice value $\ln[(1-\kappa)/\kappa]$ (line). (c) Integrated rate: exact continuum result (line), tangent continuation (circles) and the naive penalty-regularized linear response (squares), which is biased by a factor of about $1.45$.}
 \label{fig:azmu}
 \end{figure*}
 
@@ -333,7 +333,7 @@ and the binomial identity $\sum_{s<j\le s'}\binom ns\binom n{s'}(s'-s)=n2^{n-1}\
 %=====================================================================
 \emph{Green functions.} With weights $1$ (horizontal) and $i$ (vertical), the inverse Kasteleyn matrix of the plane is
 \begin{equation}
-G(\Delta x,\Delta y)=\frac1{4\pi^2}\int_{-\pi}^{\pi}\!\!\int_{-\pi}^{\pi}\frac{e^{i(k_x\Delta x+k_y\Delta y)}}{2\cos k_x+2i\cos k_y}\,\dd k_x\,\dd k_y ,
+G(\xi,\eta)=\frac1{4\pi^2}\int_{-\pi}^{\pi}\!\!\int_{-\pi}^{\pi}\frac{e^{i(k_x\xi+k_y\eta)}}{2\cos k_x+2i\cos k_y}\,\dd k_x\,\dd k_y ,
 \label{eq:Gplane}
 \end{equation}
 and its values at lattice offsets are of the form $a+b/\pi$ with rational $a,b$. The half plane and the quadrant are obtained by reflections about the line one row (column) outside the boundary, e.g.\ $G_Q(b,w)=G(X_1,Y_1)-G(X_2,Y_1)-G(X_1,Y_2)+G(X_2,Y_2)$ with $X_1=|x_b-x_w|$, $X_2=x_b+x_w+2$ and likewise for $Y$.
@@ -369,54 +369,54 @@ Limit shapes were computed by minimizing the Cohn--Kenyon--Propp functional with
 
 %=====================================================================
 \begin{thebibliography}{99}
-\bibitem{Kasteleyn1961} P. W. Kasteleyn, Physica \textbf{27}, 1209 (1961).
-\bibitem{TemperleyFisher1961} H. N. V. Temperley and M. E. Fisher, Philos. Mag. \textbf{6}, 1061 (1961).
-\bibitem{FisherStephenson1963} M. E. Fisher and J. Stephenson, Phys. Rev. \textbf{132}, 1411 (1963).
-\bibitem{Hartwig1966} R. E. Hartwig, J. Math. Phys. \textbf{7}, 286 (1966).
-\bibitem{Kenyon2000} R. Kenyon, Ann. Probab. \textbf{28}, 759 (2000).
-\bibitem{Kenyon2001} R. Kenyon, Ann. Probab. \textbf{29}, 1128 (2001).
-\bibitem{Nienhuis1984} B. Nienhuis, J. Stat. Phys. \textbf{34}, 731 (1984).
-\bibitem{Henley2010} C. L. Henley, Annu. Rev. Condens. Matter Phys. \textbf{1}, 179 (2010).
-\bibitem{Huse2003} D. A. Huse, W. Krauth, R. Moessner, and S. L. Sondhi, Phys. Rev. Lett. \textbf{91}, 167004 (2003).
-\bibitem{Castelnovo2008} C. Castelnovo, R. Moessner, and S. L. Sondhi, Nature \textbf{451}, 42 (2008).
-\bibitem{Wang2006} R. F. Wang \emph{et al.}, Nature \textbf{439}, 303 (2006).
-\bibitem{Ladak2010} S. Ladak, D. E. Read, G. K. Perkins, L. F. Cohen, and W. R. Branford, Nat. Phys. \textbf{6}, 359 (2010).
-\bibitem{FendleyMoessnerSondhi2002} P. Fendley, R. Moessner, and S. L. Sondhi, Phys. Rev. B \textbf{66}, 214513 (2002).
-\bibitem{PriezzhevRuelle2008} V. B. Priezzhev and P. Ruelle, Phys. Rev. E \textbf{77}, 061126 (2008).
-\bibitem{Ciucu2010} M. Ciucu, Trans. Amer. Math. Soc. \textbf{362}, 4921 (2010).
-\bibitem{CiucuKrattenthaler2011} M. Ciucu and C. Krattenthaler, Commun. Math. Phys. \textbf{302}, 253 (2011).
-\bibitem{Allegra2015} N. Allegra, Nucl. Phys. B \textbf{894}, 685 (2015).
-\bibitem{JockuschProppShor1998} W. Jockusch, J. Propp, and P. Shor, arXiv:math/9801068 (1998).
-\bibitem{CohnKenyonPropp2001} H. Cohn, R. Kenyon, and J. Propp, J. Amer. Math. Soc. \textbf{14}, 297 (2001).
-\bibitem{KenyonOkounkov2007} R. Kenyon and A. Okounkov, Acta Math. \textbf{199}, 263 (2007).
-\bibitem{DeiftItsKrasovsky2011} P. Deift, A. Its, and I. Krasovsky, Ann. Math. \textbf{174}, 1243 (2011).
-\bibitem{BasorEhrhardt2017} E. Basor and T. Ehrhardt, Oper. Theory Adv. Appl. \textbf{259} (2017); arXiv:1603.00506.
-\bibitem{GharakhlooIts2020} R. Gharakhloo and A. Its, SIGMA \textbf{16}, 100 (2020).
-\bibitem{EKLP1992} N. Elkies, G. Kuperberg, M. Larsen, and J. Propp, J. Algebraic Combin. \textbf{1}, 111 (1992); \textbf{1}, 219 (1992).
-\bibitem{ChhitaYoung2014} S. Chhita and B. Young, Adv. Math. \textbf{259}, 173 (2014).
-\bibitem{CohnElkiesPropp1996} H. Cohn, N. Elkies, and J. Propp, Duke Math. J. \textbf{85}, 117 (1996).
-\bibitem{Lindstrom1973} B. Lindstr\"om, Bull. London Math. Soc. \textbf{5}, 85 (1973).
-\bibitem{GesselViennot1985} I. Gessel and G. Viennot, Adv. Math. \textbf{58}, 300 (1985).
-\bibitem{Kuo2004} E. H. Kuo, Theor. Comput. Sci. \textbf{319}, 29 (2004).
-\bibitem{ColomoSportiello2016} F. Colomo and A. Sportiello, J. Stat. Phys. \textbf{164}, 1488 (2016).
-\bibitem{KrauthMoessner2003} W. Krauth and R. Moessner, Phys. Rev. B \textbf{67}, 064503 (2003).
-\bibitem{WilkinsPowell2021} N. Wilkins and S. Powell, Phys. Rev. E \textbf{104}, 014145 (2021).
-\bibitem{TzengWu2003} W.-J. Tzeng and F. Y. Wu, J. Stat. Phys. \textbf{110}, 671 (2003); arXiv:cond-mat/0203149.
-\bibitem{Wu2006} F. Y. Wu, Phys. Rev. E \textbf{74}, 020104(R) (2006); arXiv:cond-mat/0607647.
-\bibitem{BouttierBowickGuitterJeng2008} J. Bouttier, M. Bowick, E. Guitter, and M. Jeng, Phys. Rev. E \textbf{77}, 041130 (2008).
-\bibitem{Ciucu2014} M. Ciucu, Commun. Math. Phys. \textbf{330}, 1115 (2014).
-\bibitem{Ciucu2016} M. Ciucu, Commun. Math. Phys. \textbf{344}, 223 (2016); arXiv:1405.2799.
-\bibitem{Ciucu2017} M. Ciucu, Proc. Amer. Math. Soc. \textbf{145}, 4931 (2017).
+\bibitem{Kasteleyn1961} P. W. Kasteleyn, Physica \href{https://doi.org/10.1016/0031-8914(61)90063-5}{\textbf{27}, 1209 (1961)}.
+\bibitem{TemperleyFisher1961} H. N. V. Temperley and M. E. Fisher, Philos. Mag. \href{https://doi.org/10.1080/14786436108243366}{\textbf{6}, 1061 (1961)}.
+\bibitem{FisherStephenson1963} M. E. Fisher and J. Stephenson, Phys. Rev. \href{https://doi.org/10.1103/PhysRev.132.1411}{\textbf{132}, 1411 (1963)}.
+\bibitem{Hartwig1966} R. E. Hartwig, J. Math. Phys. \href{https://doi.org/10.1063/1.1704931}{\textbf{7}, 286 (1966)}.
+\bibitem{Kenyon2000} R. Kenyon, Ann. Probab. \href{https://doi.org/10.1214/aop/1019160260}{\textbf{28}, 759 (2000)}.
+\bibitem{Kenyon2001} R. Kenyon, Ann. Probab. \href{https://doi.org/10.1214/aop/1015345599}{\textbf{29}, 1128 (2001)}.
+\bibitem{Nienhuis1984} B. Nienhuis, J. Stat. Phys. \href{https://doi.org/10.1007/BF01009437}{\textbf{34}, 731 (1984)}.
+\bibitem{Henley2010} C. L. Henley, Annu. Rev. Condens. Matter Phys. \href{https://doi.org/10.1146/annurev-conmatphys-070909-104138}{\textbf{1}, 179 (2010)}.
+\bibitem{Huse2003} D. A. Huse, W. Krauth, R. Moessner, and S. L. Sondhi, Phys. Rev. Lett. \href{https://doi.org/10.1103/PhysRevLett.91.167004}{\textbf{91}, 167004 (2003)}.
+\bibitem{Castelnovo2008} C. Castelnovo, R. Moessner, and S. L. Sondhi, Nature \href{https://doi.org/10.1038/nature06433}{\textbf{451}, 42 (2008)}.
+\bibitem{Wang2006} R. F. Wang \emph{et al.}, Nature \href{https://doi.org/10.1038/nature04447}{\textbf{439}, 303 (2006)}.
+\bibitem{Ladak2010} S. Ladak, D. E. Read, G. K. Perkins, L. F. Cohen, and W. R. Branford, Nat. Phys. \href{https://doi.org/10.1038/nphys1628}{\textbf{6}, 359 (2010)}.
+\bibitem{FendleyMoessnerSondhi2002} P. Fendley, R. Moessner, and S. L. Sondhi, Phys. Rev. B \href{https://doi.org/10.1103/PhysRevB.66.214513}{\textbf{66}, 214513 (2002)}.
+\bibitem{PriezzhevRuelle2008} V. B. Priezzhev and P. Ruelle, Phys. Rev. E \href{https://doi.org/10.1103/PhysRevE.77.061126}{\textbf{77}, 061126 (2008)}.
+\bibitem{Ciucu2010} M. Ciucu, Trans. Amer. Math. Soc. \href{https://doi.org/10.1090/S0002-9947-10-05087-7}{\textbf{362}, 4921 (2010)}.
+\bibitem{CiucuKrattenthaler2011} M. Ciucu and C. Krattenthaler, Commun. Math. Phys. \href{https://doi.org/10.1007/s00220-010-1186-5}{\textbf{302}, 253 (2011)}.
+\bibitem{Allegra2015} N. Allegra, Nucl. Phys. B \href{https://doi.org/10.1016/j.nuclphysb.2015.03.022}{\textbf{894}, 685 (2015)}.
+\bibitem{JockuschProppShor1998} W. Jockusch, J. Propp, and P. Shor, Ann. Inst. Henri Poincar\'e D, \href{https://doi.org/10.4171/AIHPD/233}{online first (2026)}; \href{https://arxiv.org/abs/math/9801068}{arXiv:math/9801068} (1998).
+\bibitem{CohnKenyonPropp2001} H. Cohn, R. Kenyon, and J. Propp, J. Amer. Math. Soc. \href{https://doi.org/10.1090/S0894-0347-00-00355-6}{\textbf{14}, 297 (2001)}.
+\bibitem{KenyonOkounkov2007} R. Kenyon and A. Okounkov, Acta Math. \href{https://doi.org/10.1007/s11511-007-0021-0}{\textbf{199}, 263 (2007)}.
+\bibitem{DeiftItsKrasovsky2011} P. Deift, A. Its, and I. Krasovsky, Ann. Math. \href{https://doi.org/10.4007/annals.2011.174.2.12}{\textbf{174}, 1243 (2011)}.
+\bibitem{BasorEhrhardt2017} E. Basor and T. Ehrhardt, Oper. Theory Adv. Appl. \href{https://doi.org/10.1007/978-3-319-49182-0_9}{\textbf{259}, 125 (2017)}; \href{https://arxiv.org/abs/1603.00506}{arXiv:1603.00506}.
+\bibitem{GharakhlooIts2020} R. Gharakhloo and A. Its, SIGMA \href{https://doi.org/10.3842/SIGMA.2020.100}{\textbf{16}, 100 (2020)}.
+\bibitem{EKLP1992} N. Elkies, G. Kuperberg, M. Larsen, and J. Propp, J. Algebraic Combin. \href{https://doi.org/10.1023/A:1022420103267}{\textbf{1}, 111 (1992)}; \href{https://doi.org/10.1023/A:1022483817303}{\textbf{1}, 219 (1992)}.
+\bibitem{ChhitaYoung2014} S. Chhita and B. Young, Adv. Math. \href{https://doi.org/10.1016/j.aim.2014.01.023}{\textbf{259}, 173 (2014)}.
+\bibitem{CohnElkiesPropp1996} H. Cohn, N. Elkies, and J. Propp, Duke Math. J. \href{https://doi.org/10.1215/S0012-7094-96-08506-3}{\textbf{85}, 117 (1996)}.
+\bibitem{Lindstrom1973} B. Lindstr\"om, Bull. London Math. Soc. \href{https://doi.org/10.1112/blms/5.1.85}{\textbf{5}, 85 (1973)}.
+\bibitem{GesselViennot1985} I. Gessel and G. Viennot, Adv. Math. \href{https://doi.org/10.1016/0001-8708(85)90121-5}{\textbf{58}, 300 (1985)}.
+\bibitem{Kuo2004} E. H. Kuo, Theor. Comput. Sci. \href{https://doi.org/10.1016/j.tcs.2004.02.022}{\textbf{319}, 29 (2004)}.
+\bibitem{ColomoSportiello2016} F. Colomo and A. Sportiello, J. Stat. Phys. \href{https://doi.org/10.1007/s10955-016-1590-0}{\textbf{164}, 1488 (2016)}.
+\bibitem{KrauthMoessner2003} W. Krauth and R. Moessner, Phys. Rev. B \href{https://doi.org/10.1103/PhysRevB.67.064503}{\textbf{67}, 064503 (2003)}.
+\bibitem{WilkinsPowell2021} N. Wilkins and S. Powell, Phys. Rev. E \href{https://doi.org/10.1103/PhysRevE.104.014145}{\textbf{104}, 014145 (2021)}.
+\bibitem{TzengWu2003} W.-J. Tzeng and F. Y. Wu, J. Stat. Phys. \href{https://doi.org/10.1023/A:1022155701655}{\textbf{110}, 671 (2003)}; \href{https://arxiv.org/abs/cond-mat/0203149}{arXiv:cond-mat/0203149}.
+\bibitem{Wu2006} F. Y. Wu, Phys. Rev. E \href{https://doi.org/10.1103/PhysRevE.74.020104}{\textbf{74}, 020104(R) (2006)}; \href{https://arxiv.org/abs/cond-mat/0607647}{arXiv:cond-mat/0607647}.
+\bibitem{BouttierBowickGuitterJeng2008} J. Bouttier, M. Bowick, E. Guitter, and M. Jeng, Phys. Rev. E \href{https://doi.org/10.1103/PhysRevE.77.041130}{\textbf{77}, 041130 (2008)}.
+\bibitem{Ciucu2014} M. Ciucu, Commun. Math. Phys. \href{https://doi.org/10.1007/s00220-014-2057-2}{\textbf{330}, 1115 (2014)}.
+\bibitem{Ciucu2016} M. Ciucu, Commun. Math. Phys. \href{https://doi.org/10.1007/s00220-015-2528-0}{\textbf{344}, 223 (2016)}; \href{https://arxiv.org/abs/1405.2799}{arXiv:1405.2799}.
+\bibitem{Ciucu2017} M. Ciucu, Proc. Amer. Math. Soc. \href{https://doi.org/10.1090/proc/13651}{\textbf{145}, 4931 (2017)}.
 \bibitem{Ciucu2015} M. Ciucu, Commun. Math. Phys. \textbf{334}, 507 (2015).
-\bibitem{CiucuFischer2015} M. Ciucu and I. Fischer, \emph{A triangular gap of size two in a sea of dimers on a $60^\circ$ angle}, arXiv:1405.4235.
-\bibitem{CiucuFischer2016} M. Ciucu and I. Fischer, Adv. Appl. Math. \textbf{73}, 1 (2016); arXiv:1412.3945.
-\bibitem{CohnLarsenPropp1998} H. Cohn, M. Larsen, and J. Propp, New York J. Math. \textbf{4}, 137 (1998).
+\bibitem{CiucuFischer2015} M. Ciucu and I. Fischer, J. Phys. A \href{https://doi.org/10.1088/1751-8113/45/49/494011}{\textbf{45}, 494011 (2012)}; \href{https://arxiv.org/abs/1405.4235}{arXiv:1405.4235}.
+\bibitem{CiucuFischer2016} M. Ciucu and I. Fischer, Adv. Appl. Math. \href{https://doi.org/10.1016/j.aam.2015.09.008}{\textbf{73}, 1 (2016)}; \href{https://arxiv.org/abs/1412.3945}{arXiv:1412.3945}.
+\bibitem{CohnLarsenPropp1998} H. Cohn, M. Larsen, and J. Propp, New York J. Math. \href{https://nyjm.albany.edu/j/1998/4-10.html}{\textbf{4}, 137 (1998)}.
 \bibitem{PaperII} C. Won, \emph{Where forced defects go: fractional corner charges, images and screening in dimer coverings} (in preparation).
-\bibitem{Aggarwal2020} A. Aggarwal, Invent. Math. \textbf{220}, 611 (2020).
-\bibitem{DiFrancescoGuitter2018} P. Di Francesco and E. Guitter, J. Phys. A \textbf{51}, 355201 (2018).
-\bibitem{JohanssonNordenstam2006} K. Johansson and E. Nordenstam, Electron. J. Probab. \textbf{11}, 1342 (2006).
-\bibitem{Russkikh2018} M. Russkikh, Probab. Theory Relat. Fields \textbf{171}, 281 (2018).
-\bibitem{BerestyckiLiu2023} N. Berestycki and M. Liu, \emph{Piecewise Temperleyan dimers and a multiple SLE$_8$}, arXiv:2301.08513 (2023).
+\bibitem{Aggarwal2020} A. Aggarwal, Invent. Math. \href{https://doi.org/10.1007/s00222-019-00938-6}{\textbf{220}, 611 (2020)}.
+\bibitem{DiFrancescoGuitter2018} P. Di Francesco and E. Guitter, J. Phys. A \href{https://doi.org/10.1088/1751-8121/aad028}{\textbf{51}, 355201 (2018)}.
+\bibitem{JohanssonNordenstam2006} K. Johansson and E. Nordenstam, Electron. J. Probab. \href{https://doi.org/10.1214/EJP.v11-370}{\textbf{11}, 1342 (2006)}.
+\bibitem{Russkikh2018} M. Russkikh, Commun. Math. Phys. \href{https://doi.org/10.1007/s00220-018-3113-0}{\textbf{359}, 189 (2018)}.
+\bibitem{BerestyckiLiu2023} N. Berestycki and M. Liu, \emph{Piecewise Temperleyan dimers and a multiple SLE$_8$}, \href{https://arxiv.org/abs/2301.08513}{arXiv:2301.08513} (2023).
 \end{thebibliography}
 
 \end{document}
