@@ -7,7 +7,6 @@
 
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
-\newtheorem{conjecture}{Conjecture}
 \newcommand{\AD}{\mathrm{AD}}
 \newcommand{\Bin}{\mathrm{Bin}}
 \newcommand{\dd}{\mathrm{d}}
@@ -23,7 +22,7 @@
 \date{\today}
 
 \begin{abstract}
-When a planar region cannot be covered completely by dimers, for example a chessboard with two opposite corners removed, uncovered sites (monomers) are forced to exist but are free to move. We ask where they go when all admissible configurations are equally likely, and use their distribution as a parameter-free probe of how a boundary acts on the defects of a constrained system. Exact enumeration on square-lattice domino regions shows two regimes: power-law distributions controlled by the corners when the boundary is straight, and confinement to a boundary layer, with exponentially small weight beyond it, when the boundary is a staircase that freezes the dimers next to it. We introduce a boundary chemical potential, $\mu=\delta\ln Z/\delta h_\partial$, the response of the macroscopic entropy to a shift of the boundary height, which connects the two regimes. On a boundary adjacent to an untilted liquid $\mu=0$; next to tilted or frozen regions $\mu\neq0$ and the defect weight acquires a factor $\exp\int\mu\,\dd s$. Inside frozen regions $\mu$ is not fixed by the limit shape; we propose to obtain it by continuing the complex Burgers solution along tangent lines to the arctic curve. This ansatz reproduces identically the slope of the exact large-deviation law of the Aztec diamond, and the same framework predicts without free parameters the trapping rate in mixed straight/staircase domains. When the defect path runs along frozen edges, linear response fails; a layer-removal cost $\partial\ln Z/\partial(\text{size})$ with competing nested channels restores agreement. This rule, inferred from the Aztec diamond, predicts the exact pair rates for lozenge tilings of hexagons to within $0.4\%$. There the layer cost is exactly $\partial\ln Z/\partial c$, the near-corner channel reduces to the entropy of a single free lattice path, and the rule selects correctly between this channel and linear response. In the power-law regime the defects are governed by fractional corner charges and same-sign images, which are treated in a companion paper. We prove the corner-to-boundary law $4/[\pi(x+1)]$, reduce straight-string determinants to a single scalar Fisher--Hartwig symbol, and identify, to 18 digits, the half-plane and quadrant amplitudes as $2^{3/8}G(\tfrac12)^2$ and $2^{9/8}G(\tfrac12)^2$.
+When a planar region cannot be covered completely by dimers, for example a chessboard with two opposite corners removed, uncovered sites (monomers) are forced to exist but are free to move. We ask where they go when all admissible configurations are equally likely, and use their distribution as a parameter-free probe of how a boundary acts on the defects of a constrained system. Exact enumeration on square-lattice domino regions shows two regimes: power-law distributions controlled by the corners when the boundary is straight, and confinement to a boundary layer, with exponentially small weight beyond it, when the boundary is a staircase that freezes the dimers next to it. We introduce a boundary chemical potential, $\mu=\delta\ln Z/\delta h_\partial$, the response of the macroscopic entropy to a shift of the boundary height, which connects the two regimes. On a boundary adjacent to an untilted liquid $\mu=0$; next to tilted or frozen regions $\mu\neq0$ and the defect weight acquires a factor $\exp\int\mu\,\dd s$. Inside frozen regions $\mu$ is not fixed by the limit shape; we propose to obtain it by continuing the complex Burgers solution along tangent lines to the arctic curve. This ansatz reproduces identically the slope of the exact large-deviation law of the Aztec diamond, and the same framework predicts without free parameters the trapping rate in mixed straight/staircase domains. When the defect path runs along frozen edges, linear response fails; a layer-removal cost $\partial\ln Z/\partial(\text{size})$ with competing nested channels restores agreement. This rule, inferred from the Aztec diamond, predicts the exact pair rates for lozenge tilings of hexagons to within $0.4\%$. There the layer cost is exactly $\partial\ln Z/\partial c$, the near-corner channel reduces to the entropy of a single free lattice path, and the rule selects correctly between this channel and linear response. In the power-law regime the defects are governed by fractional corner charges and same-sign images, which are treated in a companion paper. We prove the corner-to-boundary law $4/[\pi(x+1)]$, reduce straight-string determinants to a single scalar Fisher--Hartwig symbol, and identify, to at least 17 digits, the half-plane and quadrant amplitudes as $2^{3/8}G(\tfrac12)^2$ and $2^{9/8}G(\tfrac12)^2$.
 \end{abstract}
 
 \maketitle
@@ -40,7 +39,7 @@ Here we ask a different and very elementary question. Suppose a finite region is
 
 Our main results are the following.
 
-(i) \emph{Boundary chemical potential} (Sec.~\ref{sec:mu}). We introduce $\mu(s)=\delta\ln Z/\delta h_\partial(s)$, the response of the macroscopic entropy to a shift of the boundary height. This is precisely the perturbation created by a defect and the string that connects it to the boundary, so to leading exponential order the defect weight is $\exp\int\mu\,\dd s$, Eq.~\eqref{eq:mu}. On a straight edge next to an untilted liquid, $\mu=0$ and only the power laws of the Coulomb gas remain; next to tilted or frozen regions, $\mu\neq0$ and defects are trapped. In frozen regions the limit shape~\cite{CohnKenyonPropp2001,KenyonOkounkov2007} does not determine $\mu$. We propose to fix it by continuing the dual variables of the complex Burgers equation along tangent lines to the arctic curve, a reversed use of the tangent method~\cite{ColomoSportiello2016,DiFrancescoGuitter2018}. For the Aztec diamond this ansatz gives $\mu\delta/2=\ln[(1-\kappa)/\kappa]$, Eq.~\eqref{eq:muaztec}, identical to the slope of the exact lattice law, whereas a naive regularization is off by a factor of about $1.45$. In a ``house''-shaped domain that mixes straight and staircase edges, the same construction predicts the exponential trapping rate and the optimal trapping point without free parameters (Fig.~\ref{fig:house}).
+(i) \emph{Boundary chemical potential} (Sec.~\ref{sec:mu}). We introduce $\mu(s)=\delta\ln Z/\delta h_\partial(s)$, the response of the macroscopic entropy to a shift of the boundary height. This is precisely the perturbation created by a defect and the string that connects it to the boundary, so to leading exponential order the defect weight is $\exp\int\mu\,\dd s$, Eq.~\eqref{eq:mu}. On a straight edge next to an untilted liquid, $\mu=0$ and only the power laws of the Coulomb gas remain; next to tilted or frozen regions, $\mu\neq0$ and defects are trapped. In frozen regions the limit shape~\cite{CohnKenyonPropp2001,KenyonOkounkov2007} does not determine $\mu$. We propose to fix it by continuing the dual variables of the complex Burgers equation along tangent lines to the arctic curve, a reversed use of the tangent method~\cite{ColomoSportiello2016,DiFrancescoGuitter2018}. For the Aztec diamond this ansatz gives $\mu\Delta/2=\ln[(1-\kappa)/\kappa]$, Eq.~\eqref{eq:muaztec}, identical to the slope of the exact lattice law, whereas a naive regularization is off by a factor of about $1.45$. In a ``house''-shaped domain that mixes straight and staircase edges, the same construction predicts the exponential trapping rate and the optimal trapping point without free parameters (Fig.~\ref{fig:house}).
 
 (ii) \emph{Layer cost and competing channels} (Sec.~\ref{sec:mu}). When the defect path runs along frozen edges, linear response is not enough. Each defect on a frozen staircase forces a zipper of dominoes, and two zippers meeting at a corner remove a layer of the domain. The resulting rule, Eq.~\eqref{eq:rule}, adds the layer-removal cost $\partial\ln Z/\partial(\text{size})$ and optimizes over nested channels. Inferred from the Aztec diamond, it predicts the exact pair rates for lozenge tilings of hexagons to within $0.4\%$ (Table~\ref{tab:lozenge}). The layer cost required by consistency is exactly the derivative of $\ln Z$ along the defect-free side of the hexagon, Eq.~\eqref{eq:layerhex}. Near the corner the rule reduces to the entropy of a single free lattice path, Eq.~\eqref{eq:freepath}, which no hexagon parameter enters; further out it reduces to linear response, and the exact data confirm where it switches between the two.
 
@@ -76,7 +75,7 @@ We use three independent exact methods.
 \end{equation}
 where $(b_j,w_l)$ are the endpoints of the string edges.
 For the infinite plane, half plane and quadrant, the entries of $G$ are exact numbers of the form $a+b/\pi$ with rational $a,b$. We generate them by an exact recursion and evaluate determinants in ball arithmetic (Arb) with certified error bounds, up to string lengths $r=1024$.
-On $8\times8$ boards the three methods agree for all 1552 defect configurations. Aztec-diamond ratios were obtained from exact integer inverses (FLINT), because double precision fails beyond $n\simeq44$ (the condition number reaches $\sim10^{17}$ at $n=64$).
+On $8\times8$ boards the three methods agree for every defect configuration we compared. Aztec-diamond ratios were obtained from exact integer inverses (FLINT), because double precision fails beyond $n\simeq44$ (the condition number reaches $\sim10^{17}$ at $n=64$).
 All key claims of Secs.~\ref{sec:exact}--\ref{sec:mu} were independently re-derived from scratch by a separate code base; no discrepancy was found.
 
 %=====================================================================
@@ -100,12 +99,12 @@ with $f$ a conformal map onto the upper half plane, reproduces exact densities o
 In the infinite quadrant with its corner cell $c$ removed, place a white defect on the boundary cell $(x,0)$, with $x$ odd. Then, for $x\ge3$,
 \begin{equation}
 \begin{split}\frac{Z(Q\setminus\{c,(x,0)\})}{Z(Q)}&=(-1)^{\frac{x-1}{2}}\,\frac4\pi\int_0^{\pi/2}\!\sin\theta\,\sin[(x+1)\theta]\\&\qquad\times\sqrt{1+\cos^2\theta}\,\dd\theta\\
-&=\frac{4}{\pi(x+1)}+O(x^{-3}).\end{split}
+&=\frac{4}{\pi(x+1)}-\frac{48}{\pi(x+1)^5}+O(x^{-7}).\end{split}
 \label{eq:thmA}
 \end{equation}
 The values are of the form ``integer minus rational$/\pi$'', e.g.\ $2-16/(3\pi)$ at $x=3$.
 \end{theorem}
-The proof diagonalizes the box Kasteleyn matrix by sine functions and evaluates one integral in closed form. The leading term comes from $\theta=\pi/2$, and the next order vanishes by parity. The exponent $-1$ is the Coulomb-gas value $|f'|^{1/2}|f|^{-3/4}$ for $f=z^2$, i.e.\ a boundary defect next to the removed-corner charge $q_c=+\tfrac34$~\cite{PaperII}, while the prefactor $4/\pi$ is a lattice quantity.
+The proof is given in Appendix~\ref{app:exactproofs}. The leading term comes from the endpoint $\theta=\pi/2$; the term of order $x^{-3}$ vanishes because $\sin\theta\sqrt{1+\cos^2\theta}$ has zero second derivative there. The exponent $-1$ is the Coulomb-gas value $|f'|^{1/2}|f|^{-3/4}$ for $f=z^2$, i.e.\ a boundary defect next to the removed-corner charge $q_c=+\tfrac34$~\cite{PaperII}, while the prefactor $4/\pi$ is a lattice quantity.
 
 \subsection{A single scalar symbol}
 For a vertical string, the horizontal offset between the black end of the $j$th string edge and the white end of the $l$th depends only on the parity of $j-l$. Hence $I-2G$ is a Toeplitz matrix in $j-l$. Summing the Fourier series in closed form gives the symbol
@@ -113,24 +112,24 @@ For a vertical string, the horizontal offset between the black end of the $j$th 
 \sigma(e^{i\varphi})=\mathrm{sgn}(\cos\varphi)\,\frac{\cos\varphi+i}{\sqrt{1+\cos^2\varphi}},
 \label{eq:sigma}
 \end{equation}
-which is a pure phase with jumps of $\pi$ at the massless points $\varphi=\pm\pi/2$ (Fig.~\ref{fig:pairs}b). Moreover, when the defect sits at the end of the string and the removed cell at its start, the border row of Eq.~\eqref{eq:bordered} equals $-\tfrac12$ times the first row. It can therefore be eliminated exactly. With $c_m$ the Fourier coefficients of $\sigma$,
+which is a pure phase with jumps of $\pi$ at the massless points $\varphi=\pm\pi/2$ (Fig.~\ref{fig:pairs}b). Moreover, when the defect sits at the end of the string and the removed cell at its start, the border row of Eq.~\eqref{eq:bordered} equals $-\tfrac12$ times the first row up to a single entry. It can therefore be eliminated exactly (Appendix~\ref{app:exactproofs}). With $c_m$ the Fourier coefficients of $\sigma$,
 \begin{align}
 R_{\rm bulk}(r)&=\tfrac12\left|\det\left[c_{j-k-1}\right]_{j,k=0}^{r-1}\right|,\\
 R_{\rm half}(r)&=\tfrac12\left|\det\left[c_{j-k-1}-c_{j+k+3}\right]_{j,k=0}^{r-1}\right|,
 \label{eq:reductions}
 \end{align}
-for a pair at vertical distance $r$ in the plane, and for a boundary cell and a defect at height $r$ above it in the half plane. The Hankel part in the second line is the lattice image charge.
+for a pair at vertical distance $r$ in the plane, and for a boundary cell and a defect at height $r$ above it in the half plane. The derivation of Eq.~\eqref{eq:sigma} and of Eq.~\eqref{eq:reductions} is given in Appendix~\ref{app:exactproofs}. The Hankel part in the second line is the lattice image charge.
 
 \subsection{Amplitudes}
 The symbol $z\sigma$ is of Fisher--Hartwig type with $\beta_1=\beta_2=\tfrac12$ at $z=\pm i$. The Deift--Its--Krasovsky asymptotics~\cite{DeiftItsKrasovsky2011} then gives
 \begin{equation}
 R_{\rm bulk}(r)\simeq \pi\,2^{-3/4}\,G(\tfrac12)^4\,r^{-1/2}=0.2473718\ldots\,r^{-1/2}.
 \end{equation}
-The factors are $2^{-1/4}$ from $\sum_k kV_kV_{-k}=-\mathrm{artanh}(q^2)$ with $q=\sqrt2-1$, $2^{1/2}$ from $|z_1-z_2|^{2\beta_1\beta_2}$, and $[G(\tfrac32)G(\tfrac12)]^2$ from the two jumps. This axis amplitude was first obtained in closed form by Wilkins and Powell~\cite{WilkinsPowell2021} from a Toeplitz representation derived with the transfer matrix; their $E/2=2^{-7/12}e^{6\zeta'(-1)}$ equals $\pi2^{-3/4}G(\tfrac12)^4$. The same constant was obtained for diagonal separation by Hartwig~\cite{Hartwig1966} ($B/4$ with $B=0.98948729$). The scalar symbol reproduces both and extends directly to the half plane and the quadrant. For the half plane and the quadrant we established the amplitudes by certified arithmetic up to $r=1024$ and extrapolation, to 18--19 digits (Fig.~\ref{fig:pairs}c):
+The factors are $2^{-1/4}$ from $\sum_k kV_kV_{-k}=-\mathrm{artanh}(q^2)$ with $q=\sqrt2-1$, $2^{1/2}$ from $|z_1-z_2|^{2\beta_1\beta_2}$, and $[G(\tfrac32)G(\tfrac12)]^2$ from the two jumps. This axis amplitude was first obtained in closed form by Wilkins and Powell~\cite{WilkinsPowell2021} from a Toeplitz representation derived with the transfer matrix; their $E/2=2^{-7/12}e^{6\zeta'(-1)}$ equals $\pi2^{-3/4}G(\tfrac12)^4$. The same constant was obtained for diagonal separation by Hartwig~\cite{Hartwig1966} ($B/4$ with $B=0.98948729$). The scalar symbol reproduces both and extends directly to the half plane and the quadrant. For the half plane and the quadrant, where $R\simeq C\,d^{-3/4}$, we established the amplitudes by certified arithmetic up to $r=1024$ and extrapolation in $1/r$, to 17--20 digits; the same procedure reproduces the known bulk amplitude to 17 digits (Appendix~\ref{app:exactproofs}, Fig.~\ref{fig:pairs}c):
 \begin{equation}
 C_{\rm half}=2^{3/8}G(\tfrac12)^2,\qquad C_{\rm quad}=2^{9/8}G(\tfrac12)^2 .
 \end{equation}
-The pattern ``lattice value $=$ operator normalization $\times$ continuum Coulomb-gas correlator'' accounts for all three. The transcendental factor $G(\tfrac12)^2$ belongs to each bulk monomer, while the boundary and corner normalizations involve only $\pi$ and powers of $2$. A proof for the half plane would require the asymptotics of a Toeplitz+Hankel determinant with a \emph{non-even} Fisher--Hartwig symbol $z^{-1}\sigma$ of winding $-1$. This lies just outside the existing theory~\cite{DeiftItsKrasovsky2011,BasorEhrhardt2017,GharakhlooIts2020}.
+The pattern ``lattice value $=$ operator normalization $\times$ continuum Coulomb-gas correlator'' accounts for all three. The transcendental factor $G(\tfrac12)^2$ belongs to each bulk monomer, while the boundary and corner normalizations involve only $\pi$ and powers of $2$. A proof for the half plane would require the asymptotics of the Toeplitz+Hankel determinant in Eq.~\eqref{eq:reductions}. Its Toeplitz part has the same symbol $z\sigma$ as the bulk, which is not even under $z\to z^{-1}$, and its Hankel part is shifted by $j+k+3$. This combination lies just outside the existing theory~\cite{DeiftItsKrasovsky2011,BasorEhrhardt2017,GharakhlooIts2020}.
 
 \begin{figure*}[t]
 \includegraphics[width=\textwidth]{figs/fig5_pairs.pdf}
@@ -169,15 +168,15 @@ Equation~\eqref{eq:thmE} is equivalent to the boundary generating function of Ch
 %=====================================================================
 
 \subsection{Definition}
-A defect and the removed cell are joined, along the boundary, by an arc $\Gamma$ on which the boundary height is shifted by $\delta=2$ in units of $h$ (the Thurston height winds by $4$ around a monomer). To leading exponential order the defect weight is the change of the macroscopic entropy. Since the shift is of order $1/n$ in scaled units, this is the linear response
+A defect and the removed cell are joined, along the boundary, by an arc $\Gamma$ on which the boundary height is shifted by $\Delta=2$ in units of $h$ (the Thurston height winds by $4$ around a monomer). To leading exponential order the defect weight is the change of the macroscopic entropy. Since the shift is of order $1/n$ in scaled units, this is the linear response
 \begin{equation}
-\begin{split}\ln w&\simeq \delta\int_\Gamma\mu(s)\,\dd s,\\ \mu(s)&=\frac{\delta \ln Z}{\delta h_\partial(s)}=\mathbf n\cdot\nabla_{\!p}\,\mathrm{ent}(\nabla h)\big|_{\partial},\end{split}
+\begin{split}\ln w&\simeq \Delta\int_\Gamma\mu(s)\,\dd s,\\ \mu(s)&=\frac{\delta \ln Z}{\delta h_\partial(s)}=\mathbf n\cdot\nabla_{\!p}\,\mathrm{ent}(\nabla h)\big|_{\partial},\end{split}
 \label{eq:mu}
 \end{equation}
 where $\mathrm{ent}$ is the Cohn--Kenyon--Propp local entropy~\cite{CohnKenyonPropp2001}, $h$ is the limit shape and $\mathbf n$ is the outward normal. On a flat, liquid-adjacent edge such as that of the chessboard, $\nabla h=0$ gives $\mu=0$. The exponential factor is then absent and only the Coulomb-gas power laws of Sec.~\ref{sec:coulomb} remain. On staircase edges, and on straight edges adjacent to a \emph{tilted} liquid, $\mu\neq0$ and the defects are trapped exponentially.
 
 \subsection{Frozen boundaries: tangent continuation}
-In a frozen region the minimizer $h$ lies on the boundary of the allowed slope polygon, so it does not determine $\nabla_p\mathrm{ent}$. Consistently, a penalty-regularized finite-element solution gives values of $\mu$ that depend on the regularization, by factors of order $1.5$ (Fig.~\ref{fig:azmu}c). We supply the missing information by an ansatz based on the complex Burgers structure of dimer limit shapes~\cite{KenyonOkounkov2007}. The dual variables $(\ln|z|,\ln|w|)$ are constant along straight characteristics, and we continue them into frozen regions along the tangent lines to the arctic curve. This is the tangent method of Colomo and Sportiello~\cite{ColomoSportiello2016,DiFrancescoGuitter2018,Aggarwal2020} used in reverse: there the boundary response is used to locate the arctic curve, here the known arctic curve fixes the boundary response.
+In a frozen region the minimizer $h$ lies on the boundary of the allowed slope polygon, so it does not determine $\nabla_p\mathrm{ent}$. Consistently, a penalty-regularized finite-element solution gives values of $\mu$ that depend on the regularization, by a $\kappa$-dependent factor, about $1.45$ for the integrated rate (Fig.~\ref{fig:azmu}c). We supply the missing information by an ansatz based on the complex Burgers structure of dimer limit shapes~\cite{KenyonOkounkov2007}. The dual variables $(\ln|z|,\ln|w|)$ are constant along straight characteristics, and we continue them into frozen regions along the tangent lines to the arctic curve. This is the tangent method of Colomo and Sportiello~\cite{ColomoSportiello2016,DiFrancescoGuitter2018,Aggarwal2020} used in reverse: there the boundary response is used to locate the arctic curve, here the known arctic curve fixes the boundary response.
 
 For the uniform Aztec diamond ($|x|+|y|\le1$) the local dimer probabilities are known in closed form~\cite{CohnElkiesPropp1996}:
 \begin{equation}
@@ -187,9 +186,16 @@ and similarly $p_{N,S}$ with $y$. Their ratios have finite limits on the arctic 
 \begin{equation}
 Q(\kappa)=\frac{\bigl(2\kappa^2-1,\;2\kappa^2-4\kappa+1\bigr)}{2(2\kappa^2-2\kappa+1)} .
 \end{equation}
-Projecting the dual variables at $Q$ onto the edge normal gives
+On the arctic circle the dual variables are
+$F(x,y)=\bigl(-\tfrac12\ln|\tfrac{1+2x}{1-2x}|,\ \tfrac12\ln|\tfrac{1+2y}{1-2y}|\bigr)$.
+At $Q=(X,Y)$, which satisfies $X^2+Y^2=\tfrac12$, one finds
 \begin{equation}
-\frac{\delta}{2}\,\mu(\kappa)=\frac12\ln\!\left[\Bigl(\frac{1-\kappa}{\kappa}\Bigr)^{\!2}\right]=\ln\frac{1-\kappa}{\kappa}
+\frac{1+2X}{1-2X}=\frac{\kappa(2\kappa-1)}{1-\kappa},\qquad
+\frac{1+2Y}{1-2Y}=\frac{(2\kappa-1)(\kappa-1)}{\kappa},
+\end{equation}
+so that the factor $2\kappa-1$ cancels and $F_x+F_y=\tfrac12\ln[(1-\kappa)^2/\kappa^2]$ for all $\kappa$. Projecting the dual variables at $Q$ onto the edge normal therefore gives
+\begin{equation}
+\frac{\Delta}{2}\,\mu(\kappa)=\frac12\ln\!\left[\Bigl(\frac{1-\kappa}{\kappa}\Bigr)^{\!2}\right]=\ln\frac{1-\kappa}{\kappa}
 \label{eq:muaztec}
 \end{equation}
 identically in $\kappa$. This is exactly the lattice slope $\ln[(n-k)/k]$ that follows from Eq.~\eqref{eq:thmD}, and from Eq.~\eqref{eq:thmC} for $k>n/2$. The limit shape plus tangent continuation thus reproduces the slope of the large-deviation profile $n[H(\kappa)-\ln2]$ of the Aztec diamond (Fig.~\ref{fig:azmu}); its constant offset $\ln2$ is the layer cost of Sec.~\ref{sec:layer}. The same procedure applied to the arctic curve extracted from a finite-element solution reproduces Eq.~\eqref{eq:muaztec} to 1--3\%.
@@ -201,7 +207,7 @@ identically in $\kappa$. This is exactly the lattice slope $\ln[(n-k)/k]$ that f
 \end{figure*}
 
 \subsection{A mixed domain}
-As a test with no free parameter we consider a ``house'': an $N\times N$ square whose two upper corners are cut by staircases of opposite colours (size $k$). The staircases balance the colours, and removing a1 creates one defect. Exact integer computations up to $N=128$ show that the defect leaves a1, the Coulomb attractor, and is trapped on the staircase of the same colour with weight $w\simeq e^{RN}N^{-1}$. The exact rates are $R=0.213$ for $k=N/2$ and $R=0.255$ for $k=N/4$. We computed the limit shape by finite elements. We evaluated $\mu$ directly where the boundary is liquid-adjacent and, for endpoints beyond the arctic curve, by tangent continuation, and integrated Eq.~\eqref{eq:mu} along $\Gamma$. This predicts $R=0.204$--$0.217$ and $0.259$--$0.271$ (range over meshes $N=48$--$96$), with the optimum at $x/N=0.07$--$0.09$ (exact: $0.08$--$0.09$), as shown in Fig.~\ref{fig:house}. Most of the gain comes not from the staircase but from the straight left edge, because the staircases tilt the adjacent liquid. The optimum sits where $\mu$ changes sign on the staircase. Along the optimal path the boundary is liquid-adjacent, so this test probes the liquid part of $\mu$; the tangent continuation enters only for endpoints beyond the arctic curve.
+As a test with no free parameter we consider a ``house'': an $N\times N$ square whose two upper corners are cut by staircases of opposite colours (size $k$). The staircases balance the colours, and removing a1 creates one defect. Exact integer computations up to $N=128$ show that the defect leaves a1, the Coulomb attractor, and is trapped on the staircase of the same colour with weight $w\simeq e^{RN}N^{-1}$. Here $w(v)=Z(\Omega\setminus\{\mathrm{a1},v\})/Z(\Omega)$. Fitting $\ln w=RN-a\ln N+b\,(+c/N)$ to the maximum over $v$ for $N=32$--$128$ gives $R=0.214\pm0.001$ for $k=N/2$ and $R=0.2551\pm0.0002$ for $k=N/4$, with $a\approx1.1$; the uncertainty is the spread over fit forms and ranges. We computed the limit shape by finite elements. We evaluated $\mu$ directly where the boundary is liquid-adjacent and, for endpoints beyond the arctic curve, by tangent continuation, and integrated Eq.~\eqref{eq:mu} along $\Gamma$. This predicts $R=0.204$--$0.217$ and $0.259$--$0.271$ (range over meshes $N=48$--$96$), with the optimum at $x/N=0.07$--$0.09$ (exact: $0.08$--$0.09$), as shown in Fig.~\ref{fig:house}. Most of the gain comes not from the staircase but from the straight left edge, because the staircases tilt the adjacent liquid. The optimum sits where $\mu$ changes sign on the staircase. Along the optimal path the boundary is liquid-adjacent, so this test probes the liquid part of $\mu$; the tangent continuation enters only for endpoints beyond the arctic curve. For the same reason the naive penalty-regularized $\mu$ gives the same optimum, so the house tests the liquid-adjacent part of Eq.~\eqref{eq:mu} and not the ansatz.
 
 \begin{figure*}[t]
 \includegraphics[width=\textwidth]{figs/fig8_house.pdf}
@@ -286,13 +292,13 @@ Several questions remain open. Among them are the Toeplitz+Hankel asymptotics th
 \begin{tabular}{p{4.6cm}p{3.0cm}}
 Result & Status\\
 \hline
-Quadrant boundary law \eqref{eq:thmA} & proof\\
+Quadrant boundary law \eqref{eq:thmA} & proof (App.~\ref{app:exactproofs})\\
 Scalar-symbol reductions \eqref{eq:reductions} & proof\\
 Bulk amplitude $\pi2^{-3/4}G(\frac12)^4$ & known: axis~\cite{WilkinsPowell2021}, diagonal~\cite{Hartwig1966}; new derivation\\
-Half-plane, quadrant amplitudes & exact (18 digits)\\
+Half-plane, quadrant amplitudes & exact (17--20 digits; App.~\ref{app:exactproofs})\\
 Aztec laws \eqref{eq:thmC}--\eqref{eq:thmE} & known~\cite{ChhitaYoung2014}; new elementary proofs of \eqref{eq:thmC}, \eqref{eq:thmD}\\
 $\mu$ of the Aztec diamond, Eq.~\eqref{eq:muaztec} & slope identity (given the tangent-continuation ansatz)\\
-House trapping rates & numerical (5\%)\\
+House trapping rates & numerical ($\le6\%$)\\
 Layer rule \eqref{eq:rule} & conjecture; exact for Aztec, 0.4\% for lozenges\\
 Lozenge layer cost \eqref{eq:layerhex}; free-path limit \eqref{eq:freepath} & proof; exact (18 digits)\\
 \end{tabular}
@@ -320,6 +326,41 @@ The code and data used in this work are available at \url{https://github.com/cyw
 \emph{Opposite edge.} By $180^\circ$ rotation, removing the east tip forces the whole north-east double layer. The south-west switch then leaves exactly two free cells $b_s,b_{s'}$ with $s<j\le s'$. Kuo's identity with two same-colour pairs gives
 $Z(I\cup\{b_s,b_{s'}\})=2^{(n-1)(n-2)/2}\binom ns\binom n{s'}\frac{s'-s}{n}$,
 and the binomial identity $\sum_{s<j\le s'}\binom ns\binom n{s'}(s'-s)=n2^{n-1}\binom{n-1}{j-1}$ yields Eq.~\eqref{eq:thmD}.
+
+%=====================================================================
+\section{Proofs and extrapolation for Sec.~\ref{sec:exact}}
+\label{app:exactproofs}
+%=====================================================================
+\emph{Green functions.} With weights $1$ (horizontal) and $i$ (vertical), the inverse Kasteleyn matrix of the plane is
+\begin{equation}
+G(\Delta x,\Delta y)=\frac1{4\pi^2}\int_{-\pi}^{\pi}\!\!\int_{-\pi}^{\pi}\frac{e^{i(k_x\Delta x+k_y\Delta y)}}{2\cos k_x+2i\cos k_y}\,\dd k_x\,\dd k_y ,
+\label{eq:Gplane}
+\end{equation}
+and its values at lattice offsets are of the form $a+b/\pi$ with rational $a,b$. The half plane and the quadrant are obtained by reflections about the line one row (column) outside the boundary, e.g.\ $G_Q(b,w)=G(X_1,Y_1)-G(X_2,Y_1)-G(X_1,Y_2)+G(X_2,Y_2)$ with $X_1=|x_b-x_w|$, $X_2=x_b+x_w+2$ and likewise for $Y$.
+
+\emph{Proof of Theorem 1.} Both removed cells lie on the boundary, so no string is needed and the ratio is $|G_Q(c,v)|$ with $c=(0,0)$, $v=(x,0)$. Carrying out the sum over images and the $k_y$ integral in Eq.~\eqref{eq:Gplane} gives, for odd $x$,
+\begin{equation}
+\begin{split}G_Q(c,v)={}&\frac2\pi\int_0^\pi\sin\theta\,\sin[(x+1)\theta]\,\mathrm{sgn}(\cos\theta)\\&\times\bigl(\sqrt{1+\cos^2\theta}-|\cos\theta|\bigr)\dd\theta .\end{split}
+\end{equation}
+Since $x+1$ is even, the substitution $\theta\to\pi-\theta$ maps the integrand on $(\pi/2,\pi)$ onto that on $(0,\pi/2)$, so
+$G_Q=\frac4\pi\int_0^{\pi/2}\sin\theta\sin[(x+1)\theta](\sqrt{1+\cos^2\theta}-\cos\theta)\,\dd\theta$.
+The term $\sin\theta\cos\theta=\tfrac12\sin2\theta$ is orthogonal to $\sin[(x+1)\theta]$ on $[0,\pi/2]$ for $x\ge3$, which gives Eq.~\eqref{eq:thmA} (at $x=1$ it contributes and the ratio is $\tfrac12$). For the asymptotics, write $N=x+1$ and $F(\theta)=\sin\theta\sqrt{1+\cos^2\theta}$. $F$ is analytic on $[0,\pi/2]$, odd about $0$ and even about $\pi/2$, so repeated integration by parts gives
+\begin{equation}
+\int_0^{\pi/2}\!F\sin N\theta\,\dd\theta=(-1)^{\frac N2+1}\Bigl[\frac{F}{N}-\frac{F''}{N^3}+\frac{F''''}{N^5}-\dots\Bigr]_{\theta=\pi/2}.
+\end{equation}
+With $u=\theta-\pi/2$ one has $F=1-u^4/2+O(u^6)$, i.e.\ $F(\pi/2)=1$, $F''(\pi/2)=0$ and $F''''(\pi/2)=-12$. This gives the sign $(-1)^{(x-1)/2}$ and the expansion $4/(\pi N)-48/(\pi N^5)+O(N^{-7})$. Numerically, $[|G_Q|-4/(\pi N)]N^5=-15.297$ at $x=129$, against $-48/\pi=-15.279$. Exact values are $2-16/(3\pi)=0.302347$ at $x=3$ and $0.209389$ at $x=5$, in agreement with the exact recursion for $G$.
+
+\emph{Scalar symbol.} For a vertical string the entries $G(b_j,w_l)$ depend only on $m=j-l$: $a(m)=G(1,m)$ for even $m$ and $G(0,m)$ for odd $m$. Summing $S(\varphi)=\sum_m a(m)e^{im\varphi}$ under the integral fixes $k_y$ to $\pm\varphi$ and $\pi\pm\varphi$; with $A=\cos\varphi$,
+\begin{equation}
+S=\frac1{4\pi}\int_{-\pi}^{\pi}\Bigl[\frac{e^{ik}+1}{2\cos k+2iA}+\frac{e^{ik}-1}{2\cos k-2iA}\Bigr]\dd k .
+\end{equation}
+Using $\int e^{ik}(2\cos k+b)^{-1}\dd k=\pi-\tfrac b2 I(b)$ and $I(\pm2iA)=\int(2\cos k\pm2iA)^{-1}\dd k=\mp i\pi\,\mathrm{sgn}(A)/\sqrt{1+A^2}$, one finds $S=\tfrac12-\mathrm{sgn}(A)(A+i)/(2\sqrt{1+A^2})$, so that $1-2S=\sigma$, Eq.~\eqref{eq:sigma}. The Fourier coefficients $c_m$ of $\sigma$ ($c_0=\tfrac12$, $c_{\pm1}=\tfrac i2$, $c_{\pm2}=0.13662$, $c_{\pm3}=-0.22676\,i,\dots$) agree with $\delta_{m0}-2a(m)$ from the exact recursion to ten digits.
+
+\emph{Reduction.} If the removed cell is the first black string endpoint, $c=b_0$, the border row $G(c,\cdot)$ of Eq.~\eqref{eq:bordered} equals $-\tfrac12$ times the first row plus $\tfrac12e_0$. Subtracting, the border row becomes $\tfrac12e_0$, and expanding along it leaves $\tfrac12$ times the minor with column $0$ removed. If the defect is the white end of the next string edge, $v=w_r$, its column reads $\delta_{jr}-2G(b_j,w_r)$ for $j<r$, so the minor is $\det[\delta_{jl}-2G(b_j,w_l)]_{j=0..r-1,\,l=1..r}=\det[c_{j-k-1}]$. In the half plane the image term adds $+2a(j+l+2)=-c_{j+l+2}$ to each entry, which gives the Hankel part $-c_{j+k+3}$ of Eq.~\eqref{eq:reductions}. The Toeplitz part therefore has symbol $z\sigma$ in both cases.
+
+\emph{Quadrant amplitude.} For the quadrant the corner cell $c=(0,0)$ is removed and the defect sits at $v=(r+1,r)$, at distance $\rho=\sqrt{r^2+(r+1)^2}$; the string consists of the $r$ horizontal edges between columns $r+1$ and $r+2$ in rows $0,\dots,r-1$, and the ratio is the full $(r+1)\times(r+1)$ bordered determinant with $G_Q$.
+
+\emph{Extrapolation.} Determinants were evaluated in ball arithmetic with working precision $5.5r+400$ bits, and the certified radii are far below the quoted digits. We fitted $R\,d^{\alpha}=C+\sum_{j=1}^{J}a_j r^{-j}$ ($\alpha=\tfrac12$ in the bulk, $\tfrac34$ for the half plane and the quadrant, $d=r$ or $\rho$) to the $K$ largest $r$ and took as error the spread over $J$ and $K$ where the estimates are stable. The bulk control reproduces $\pi2^{-3/4}G(\tfrac12)^4$ to $10^{-17}$; the half-plane and quadrant estimates agree with $2^{3/8}G(\tfrac12)^2$ and $2^{9/8}G(\tfrac12)^2$ to $10^{-17}$--$10^{-18}$ and $10^{-20}$, respectively.
 
 %=====================================================================
 \section{Numerical details}
@@ -364,11 +405,11 @@ Limit shapes were computed by minimizing the Cohn--Kenyon--Propp functional with
 \bibitem{Wu2006} F. Y. Wu, Phys. Rev. E \textbf{74}, 020104(R) (2006); arXiv:cond-mat/0607647.
 \bibitem{BouttierBowickGuitterJeng2008} J. Bouttier, M. Bowick, E. Guitter, and M. Jeng, Phys. Rev. E \textbf{77}, 041130 (2008).
 \bibitem{Ciucu2014} M. Ciucu, Commun. Math. Phys. \textbf{330}, 1115 (2014).
-\bibitem{Ciucu2016} M. Ciucu, Commun. Math. Phys. \textbf{344} (2016); arXiv:1405.2799.
+\bibitem{Ciucu2016} M. Ciucu, Commun. Math. Phys. \textbf{344}, 223 (2016); arXiv:1405.2799.
 \bibitem{Ciucu2017} M. Ciucu, Proc. Amer. Math. Soc. \textbf{145}, 4931 (2017).
 \bibitem{Ciucu2015} M. Ciucu, Commun. Math. Phys. \textbf{334}, 507 (2015).
 \bibitem{CiucuFischer2015} M. Ciucu and I. Fischer, \emph{A triangular gap of size two in a sea of dimers on a $60^\circ$ angle}, arXiv:1405.4235.
-\bibitem{CiucuFischer2016} M. Ciucu and I. Fischer, \emph{Lozenge tilings of hexagons with arbitrary dents}, arXiv:1412.3945.
+\bibitem{CiucuFischer2016} M. Ciucu and I. Fischer, Adv. Appl. Math. \textbf{73}, 1 (2016); arXiv:1412.3945.
 \bibitem{CohnLarsenPropp1998} H. Cohn, M. Larsen, and J. Propp, New York J. Math. \textbf{4}, 137 (1998).
 \bibitem{PaperII} C. Won, \emph{Where forced defects go: fractional corner charges, images and screening in dimer coverings} (in preparation).
 \bibitem{Aggarwal2020} A. Aggarwal, Invent. Math. \textbf{220}, 611 (2020).
