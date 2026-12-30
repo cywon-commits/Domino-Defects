@@ -155,7 +155,7 @@ ax.text(0,0,'liquid',ha='center',va='center'); ax.text(-0.8,-0.02,'frozen',fonts
 ax.set_aspect('equal'); ax.axis('off'); ax.set_title('(a) tangent continuation')
 me=np.array(mu['mu_exact']); mf=np.array(mu['mu_fem'])
 axs[1].plot(me[:,0],me[:,1],'-',color='k',lw=0.9,label=r'$\ln\frac{1-\kappa}{\kappa}$ (exact lattice)'); axs[1].plot(mf[:,0],mf[:,1],'o',ms=2.5,color=C1,label='limit shape + tangent')
-axs[1].set_xlabel(r'$\kappa$'); axs[1].set_ylabel(r'$\mu(\kappa)\,\delta/2$'); axs[1].legend(frameon=False,fontsize=6); axs[1].set_title('(b) boundary chemical potential')
+axs[1].set_xlabel(r'$\kappa$'); axs[1].set_ylabel(r'$\sqrt{2}\,\Delta\,\mu(\kappa)$'); axs[1].legend(frameon=False,fontsize=6); axs[1].set_title('(b) boundary chemical potential')
 ce=np.array(mu['cum_exact']); cf=np.array(mu['cum_fem']); cn=np.array(mu['cum_naive'])
 axs[2].plot(ce[:,0],ce[:,1],'-',color='k',lw=0.9,label=r'$\ln2-H(\kappa)$'); axs[2].plot(cf[:,0],cf[:,1],'o',ms=2.5,color=C1,label='tangent continuation')
 axs[2].plot(cn[:,0],cn[:,1],'s',ms=2.5,color=C2,label='naive penalty FEM')
@@ -187,19 +187,27 @@ axs[1].axvspan(0.08,0.09,color='gray',alpha=0.2,label='exact optimum')
 axs[1].set_xlabel('endpoint on the staircase $x/N$'); axs[1].set_ylabel(r'$R(x)=\frac{1}{N}\int_\Gamma\mu\,ds$'); axs[1].legend(frameon=False,fontsize=6); axs[1].set_title('(b) parameter-free rate prediction')
 save(fig,'fig8_house')
 # ---------- Fig 9 lozenge ----------
-if os.path.exists('lozfig.json'):
-  L=json.load(open('lozfig.json'))
-  fig,axs=plt.subplots(1,2,figsize=(7,2.6),gridspec_kw=dict(wspace=0.3))
+if os.path.exists('lozfig2.json'):
+  L=json.load(open('lozfig2.json'))
+  fig,axs=plt.subplots(1,2,figsize=(7,3.0),gridspec_kw=dict(wspace=0.3,width_ratios=[1,1.25]))
+  ax=axs[0]
   for (key,col,lab) in (('1,1,1',C1,'$1{:}1{:}1$'),('1,1.5,0.75',C2,'$1{:}1.5{:}0.75$')):
-      rows=L[key]['rows']; kk=[r['kap'] for r in rows]
-      axs[0].plot(kk,[r['rule'] for r in rows],'-',color=col,label='rule, hexagon '+lab); axs[0].plot(kk,[r['tau1'] for r in rows],':',color=col,label=r'$\tau=1$ only')
-      axs[0].plot(kk,[r['extrap'] for r in rows],'o',color=col,ms=3.5,label='exact (extrap.)')
-  axs[0].set_xlabel(r'dent positions $\kappa=\lambda$'); axs[0].set_ylabel('rate $\\frac{1}{n}\\ln w$'); axs[0].legend(frameon=False,fontsize=5.8); axs[0].set_title('(a) dent pair at a corner')
-  hexs=['1:1:1','1:2:1.5','2:1:1.5','1.5:1:2','0.6:1.4:1']; need=[0.52325,0.70115,0.70115,0.47414,0.44271]
-  da=[0.52289,1.18115,0.47394,0.70082,0.85032]; db=[0.52289,0.47394,1.18115,1.18115,0.27931]; dc=[0.52289,0.70082,0.70082,0.47394,0.44240]
-  x=np.arange(5); axs[1].bar(x-0.27,da,0.18,color='#bbbbbb',label=r'$\partial_a\ln Z/n$'); axs[1].bar(x-0.09,db,0.18,color='#888888',label=r'$\partial_b\ln Z/n$')
-  axs[1].bar(x+0.09,dc,0.18,color=C1,label=r'$\partial_c\ln Z/n$'); axs[1].plot(x+0.27,need,'*',color=C2,ms=7,label='required layer cost')
-  axs[1].set_xticks(x); axs[1].set_xticklabels(hexs,fontsize=6,rotation=20); axs[1].set_xlabel('hexagon $a{:}b{:}c$'); axs[1].legend(frameon=False,fontsize=6); axs[1].set_title('(b) layer cost $=\\partial_c\\ln Z$')
+      rows=L['diagonal'][key]; kk=[r['kap'] for r in rows]
+      ax.plot(kk,[r['rule'] for r in rows],'-',color=col,label='rule, '+lab)
+      ax.plot(kk,[r['tau1'] for r in rows],':',color=col,label=r'linear response ($\tau=1$)')
+      ax.plot(kk,[r['extrap'] for r in rows],'o',color=col,ms=3.5,label='exact')
+  kf=np.linspace(0.02,0.5,100); ax.plot(kf,2*kf*np.log(2),'--',color='k',lw=0.8,label=r'free path $2\kappa\ln2$')
+  ax.set_ylim(-0.25,0.75); ax.set_xlabel(r'dent positions $\kappa=\lambda$'); ax.set_ylabel(r'rate $\frac{1}{n}\ln w$'); ax.legend(frameon=False,fontsize=5.6,loc='upper left'); ax.set_title('(a) dent pair at a corner')
+  ax=axs[1]; P=L['points']; x=np.arange(len(P)); clip=6.0
+  def dev(key): return np.array([100*(p[key]-p['exact'])/p['exact'] for p in P])
+  for key,mk,col,lab,off in (('tau1','v','#888888',r'linear response ($\tau=1$)',-0.22),('free','s',C3,r'free path $\ln\binom{k+l}{k}$',0.0),('rule','o',C1,'layer rule',0.22)):
+      d=dev(key); dc_=np.clip(d,-clip,clip); ax.plot(x+off,dc_,mk,color=col,ms=4 if mk!='o' else 3.5,mfc='none' if mk!='o' else col,label=lab)
+      for xi,di in zip(x+off,d):
+          if abs(di)>clip: ax.annotate('',xy=(xi,np.sign(di)*(clip+0.6)),xytext=(xi,np.sign(di)*clip),arrowprops=dict(arrowstyle='->',color=col,lw=0.7))
+  ax.axhspan(-0.5,0.5,color='#e8e8e8',zorder=0); ax.axhline(0,color='k',lw=0.5)
+  ax.set_xticks(x); ax.set_xticklabels(['%s\n(%g,%g)'%(':'.join('%g'%v for v in p['hex']),p['k'],p['l']) for p in P],fontsize=4.6,rotation=90)
+  ax.set_ylim(-clip-1,clip+1); ax.set_ylabel(r'(prediction $-$ exact)/exact [%]'); ax.legend(frameon=False,fontsize=5.8,loc='upper left')
+  ax.set_title('(b) 14 points in five hexagons')
   save(fig,'fig9_lozenge')
 # ---------- Fig 10 triangular ----------
 fig,axs=plt.subplots(1,2,figsize=(7,2.5),gridspec_kw=dict(width_ratios=[1,1.2],wspace=0.3))
